@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income Prediction - Machine Learning Project</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img class="seal" src="/static/university-seal.png" alt="Menoufia National University seal">
+    <div>
+      <h1>Income Prediction from Census Data</h1>
+      <p>Machine Learning project &middot; data cleaning, visualisation, modelling and evaluation</p>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <span class="chip" id="dataset-chip">UCI Adult census income</span>
+    <button class="btn ghost" id="run-all">Run all six steps</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail">
+    <p class="rail-title">Project workflow</p>
+    <ol id="step-list"></ol>
+    <button class="rail-item" id="nav-predict" type="button">
+      <span class="num">+</span>
+      <span class="label">Try the model</span>
+    </button>
+    <div class="rail-foot">
+      <p><strong>Dataset</strong><br><span id="meta-rows">-</span> records, <span id="meta-cols">-</span> columns</p>
+      <p class="tiny">Every button runs the same Python functions as the step scripts in <code>src/</code>.</p>
+    </div>
+  </nav>
+
+  <main class="content">
+    <section id="welcome" class="card hero">
+      <p class="kicker">Start here</p>
+      <h2>Six steps, in the order the assignment requires</h2>
+      <p class="lead">This interface loads the raw, uncleaned dataset, shows what is wrong with it,
+        cleans it, shows the result, trains three models and explains how well they do.</p>
+      <div class="hero-grid">
+        <div><strong>1</strong><span>Load raw data</span></div>
+        <div><strong>2</strong><span>Visualise the problems</span></div>
+        <div><strong>3</strong><span>Clean and preprocess</span></div>
+        <div><strong>4</strong><span>Visualise the result</span></div>
+        <div><strong>5</strong><span>Train the model</span></div>
+        <div><strong>6</strong><span>Evaluate and discuss</span></div>
+      </div>
+      <button class="btn primary" id="start">Start with step 1</button>
+    </section>
+
+    <section id="panel" class="hidden">
+      <div class="panel-head">
+        <div>
+          <p class="kicker" id="panel-kicker">Step 1 of 6</p>
+          <h2 id="panel-title">-</h2>
+          <p class="lead" id="panel-lead"></p>
+        </div>
+        <button class="btn primary" id="panel-run">Run this step</button>
+      </div>
+      <div id="status" class="status hidden"></div>
+      <div id="results"></div>
+    </section>
+
+    <section id="predict" class="hidden">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">Interactive</p>
+          <h2>Score one person with the trained model</h2>
+          <p class="lead">Fill the record and the Random Forest returns the probability of earning more than 50K.</p>
+        </div>
+      </div>
+      <form id="predict-form" class="card form"></form>
+      <div id="predict-result" class="card result hidden"></div>
+    </section>
+  </main>
+</div>
+
+<div id="lightbox" class="lightbox hidden"><img alt=""><p></p></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
