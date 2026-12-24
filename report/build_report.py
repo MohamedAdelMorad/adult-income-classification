@@ -169,7 +169,7 @@ def build():
         f'<tr><td>{esc(n)}</td><td class="id">{esc(i)}</td></tr>' for n, i in TEAM)
     A(f"""
 <div class="cover">
-  <img class="seal" src="report/assets/university-seal.png" alt="Menoufia National University">
+  <img class="seal" src="report/assets/university-seal-report.png" alt="Menoufia National University">
   <div class="uni">Menoufia National University</div>
   <div class="fac">Faculty of Computers and Artificial Intelligence</div>
   <div class="ar">\u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0645\u0646\u0648\u0641\u064a\u0629 \u0627\u0644\u0623\u0647\u0644\u064a\u0629</div>
